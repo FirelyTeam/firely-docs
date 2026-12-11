@@ -23,7 +23,7 @@ On this site you will find the documentation for various FHIR tools and SDKs.
    * - Product
      - FHIR Version
      - Firely tools used
-   * - Forge 2026.2.0
+   * - Forge 2026.3.0
 
        |nbsp|
 
@@ -47,9 +47,9 @@ On this site you will find the documentation for various FHIR tools and SDKs.
 
        🧊 **DSTU2**
        
-     - Firely .NET SDK 6.2.1
+     - Firely .NET SDK 6.6.0
 
-       Firely Validator 3.2.0
+       Firely Validator 3.5.0
 
        |nbsp|
 
@@ -59,7 +59,7 @@ On this site you will find the documentation for various FHIR tools and SDKs.
 
        Firely .NET SDK 0.94
 
-   * - Simplifier 2026.5.0
+   * - Simplifier 2026.7.0
 
        |nbsp|
 
@@ -83,11 +83,11 @@ On this site you will find the documentation for various FHIR tools and SDKs.
        
        🧊 **DSTU2**
    
-     - Firely .NET SDK 6.4.0,
+     - Firely .NET SDK 6.9.0,
       
-       Firely Server 6.9.1
+       Firely Server 6.11.0
 
-       Firely Validator 3.3.1
+       Firely Validator 3.7.0
 
        |nbsp|
 
@@ -119,7 +119,7 @@ On this site you will find the documentation for various FHIR tools and SDKs.
 
        Firely Legacy Validator 5.11.0
 
-   * - Firely Server 6.9.1
+   * - Firely Server 6.12.0
 
        |nbsp|
 
@@ -131,13 +131,13 @@ On this site you will find the documentation for various FHIR tools and SDKs.
        
        ✔️ **STU3** - 3.0.2 
 
-     - Firely .NET SDK 6.3.0
+     - Firely .NET SDK 6.9.0
 
-       Firely Validator 3.3.0
+       Firely Validator 3.7.0
 
        |nbsp|
 
-   * - Firely .NET SDK 6.4.0
+   * - Firely .NET SDK 6.10.0
 
        |nbsp|
 
