@@ -95,7 +95,7 @@ On this site you will find the documentation for various FHIR tools and SDKs.
 
        Firely .NET SDK 1.9.1.1
 
-   * - Firely Terminal 4.0.0
+   * - Firely Terminal 5.0.0
        
        |nbsp|
 
@@ -111,7 +111,7 @@ On this site you will find the documentation for various FHIR tools and SDKs.
        
        ✔️ **STU3** - 3.0.2 
 
-     - Firely .NET SDK 6.8.0,
+     - Firely .NET SDK 6.9.0,
        
        FQL 6.0.1
 
